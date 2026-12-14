@@ -13,6 +13,16 @@
   "hidebios": 0,
   "launchlist": [
     {
+      "name": "PPSSPP 2.0 - Vulkan (recommended)",
+      "name.ch.lang": "PPSSPP 2.0 Vulkan",
+      "launch": "ppsspp_2.0_vulkan.sh"
+    },
+    {
+      "name": "PPSSPP 2.0 - OpenGL",
+      "name.ch.lang": "PPSSPP 2.0 OpenGL",
+      "launch": "ppsspp_2.0_gl.sh"
+    },
+    {
       "name": "PPSSPP 1.17.1 - OpenGL",
       "name.ch.lang": "PPSSPP正常模式",
       "launch": "ppsspp_1.17.1_gl.sh"
@@ -31,6 +41,16 @@
       "name": "---------- Performance ----------",
       "name.ch.lang": "---------------------------",
       "launch": ""
+    },
+    {
+      "name": "PPSSPP 2.0 - Vulkan - Perf.",
+      "name.ch.lang": "PPSSPP 2.0 Vulkan - Perf.",
+      "launch": "ppsspp_2.0_vulkan.sh"
+    },
+    {
+      "name": "PPSSPP 2.0 - OpenGL - Perf.",
+      "name.ch.lang": "PPSSPP 2.0 OpenGL - Perf.",
+      "launch": "ppsspp_2.0_gl.sh"
     },
     {
       "name": "PPSSPP 1.17.1 - OpenGL - Perf.",
